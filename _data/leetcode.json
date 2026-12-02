@@ -3,15 +3,15 @@
   "profile_url": "https://leetcode.com/u/KevinLee777/",
   "solved": {
     "total": 171,
-    "easy": 61,
-    "medium": 95,
+    "easy": 60,
+    "medium": 96,
     "hard": 15
   },
   "distribution": {
-    "easy_pct": 35.7,
-    "medium_pct": 55.6,
+    "easy_pct": 35.1,
+    "medium_pct": 56.1,
     "hard_pct": 8.8,
-    "easy_plus_medium_pct": 91.3
+    "easy_plus_medium_pct": 91.2
   },
   "languages": [
     {
@@ -30,6 +30,6 @@
       "relative_pct": 2.7
     }
   ],
-  "ranking": 1050660,
-  "last_updated": "2026-12-01 16:00"
+  "ranking": 1051080,
+  "last_updated": "2026-12-02 21:31"
 }
